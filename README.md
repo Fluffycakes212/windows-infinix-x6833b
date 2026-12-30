@@ -44,6 +44,17 @@ The screenshots were taken on the phone. The picture at the top is a product pic
 
 ### Credits
 
-Built with the help of open-source work, including [Project Silicium](https://github.com/Project-Silicium/Mu-Silicium). Full credits and licences will come with the first release.
+This project would not work without these people and projects:
+
+| Who | For |
+|---|---|
+| [ahsanihlwn](https://github.com/ahsanihlwn) (RennsProject SAN I) | Windows drivers for the MT6789 that our graphics, storage, USB and temperature drivers build on |
+| [Project Silicium](https://github.com/Project-Silicium/Mu-Silicium) | The UEFI base |
+| [Mesa](https://www.mesa3d.org) and its Panfrost developers | The open-source Mali graphics code |
+| [TianoCore](https://www.tianocore.org) and [Project Mu](https://microsoft.github.io/mu/) | The UEFI foundation |
+
+Thanks also to [KSN2redawew](https://github.com/KSN2redawew/WOA-X6833B-Rozen), who works on another Windows port for this phone and whose status list inspired ours.
+
+The full licence texts will come with the first release.
 
 Independent hobby project, not connected to Microsoft, Infinix, MediaTek or ARM.
