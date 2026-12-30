@@ -9,6 +9,8 @@
 - **Screen:** 6.78", 1080 x 2460
 - **Windows:** Windows 11 Pro 24H2, ARM64
 
+**More info and updates:** [Telegram, t.me/TestBenchLK](https://t.me/TestBenchLK)
+
 > [!NOTE]
 > This list shows the final goal for each feature. ✅ means the goal is reached on the real phone, 🟡 means it already works in part.
 
